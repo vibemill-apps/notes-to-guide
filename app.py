@@ -83,3 +83,4 @@ with gr.Blocks(css=CUSTOM_CSS, title="Study Guide Generator") as demo:
 
 if __name__ == "__main__":
     demo.launch()
+# works
